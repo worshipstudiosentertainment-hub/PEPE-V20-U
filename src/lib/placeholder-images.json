@@ -1,0 +1,64 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Cinematic abstract background",
+      "imageUrl": "https://i.ibb.co/ch9Tfnwm/4l.png",
+      "imageHint": "abstract cinematic"
+    },
+    {
+      "id": "pepe-perez-portrait",
+      "description": "Pepe Pérez Portrait",
+      "imageUrl": "https://i.ibb.co/8yTTcFQ/Whats-App-Image-2025-12-01-at-16-26-55.jpg",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "consulta",
+      "description": "Consulta",
+      "imageUrl": "https://i.ibb.co/vxjh2yXt/Whats-App-Image-2025-12-01-at-16-26-56.jpg",
+      "imageHint": "man office"
+    },
+    {
+      "id": "rodrigo-vargas",
+      "description": "Rodrigo Vargas",
+      "imageUrl": "https://i.ibb.co/p65k6CYf/Whats-App-Image-2025-12-05-at-20-51-42.jpg",
+      "imageHint": "man smiling"
+    },
+    {
+      "id": "gabriela-d",
+      "description": "Gabriela D.",
+      "imageUrl": "https://i.ibb.co/TqvzwtT7/Whats-App-Image-2025-12-03-at-09-21-22.jpg",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "martha-parra",
+      "description": "Martha Parra",
+      "imageUrl": "https://i.ibb.co/gsxHGRx/Whats-App-Image-2025-12-05-at-22-40-05.jpg",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "jp-rojo",
+      "description": "J.P. Rojo",
+      "imageUrl": "https://i.ibb.co/7JBhKpFx/Whats-App-Image-2025-11-19-at-15-29-30.jpg",
+      "imageHint": "man outdoors"
+    },
+    {
+      "id": "diana-a",
+      "description": "Diana A.",
+      "imageUrl": "https://i.ibb.co/mVCVFPKH/Whats-App-Image-2025-12-09-at-15-18-16.jpg",
+      "imageHint": "woman nature"
+    },
+    {
+      "id": "footer-background",
+      "description": "Footer Background",
+      "imageUrl": "https://i.ibb.co/pBt3KYKy/3333.png",
+      "imageHint": "abstract pattern"
+    },
+    {
+      "id": "logo",
+      "description": "Pepe Pérez Logo",
+      "imageUrl": "https://i.ibb.co/6JHVHkdP/full-trimmed-transparent-customcolor-1.png",
+      "imageHint": "logo text"
+    }
+  ]
+}
